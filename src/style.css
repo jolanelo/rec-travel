@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap');
+
+* { 
+  box-sizing: border-box; 
+  font-family: 'Plus Jakarta Sans', sans-serif; 
+}
+
+body { 
+  margin: 0; 
+  /* Warna background agak abu-abu agar frame kartu putih terlihat kontras */
+  background-color: #f8fafc; 
+  color: #1e293b; 
+}
+
+/* --- HEADER --- */
+.header {
+  background: linear-gradient(135deg, #1677ff 0%, #00d4ff 100%);
+  color: white;
+  padding: 80px 20px;
+  text-align: center;
+  position: relative;
+}
+
+.header h1 { font-size: 3rem; margin: 0; font-weight: 800; }
+
+.back-btn {
+  position: absolute;
+  top: 25px;
+  left: 25px;
+  width: auto !important;
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  padding: 10px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.back-btn:hover { background: white; color: #1677ff; }
+
+/* --- GRID 3 KOLOM --- */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  padding: 40px 50px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* --- CARD DENGAN FRAME (Garis Tepi) --- */
+.card {
+  background: white;
+  border-radius: 24px;
+  /* Frame tegas agar tidak nyatu dengan background */
+  border: 2px solid #e2e8f0; 
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  
+  display: flex;
+  flex-direction: column;
+  align-items: center;    /* Teks horizontal di tengah */
+  justify-content: center; /* Teks vertikal di tengah */
+  padding: 40px;
+  min-height: 280px;
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.card:hover { 
+  transform: translateY(-10px); 
+  border-color: #1677ff; /* Frame berubah biru saat disentuh */
+  box-shadow: 0 10px 25px rgba(22, 119, 255, 0.1);
+}
+
+.card h2, .card h3 { 
+  font-size: 2.2rem; 
+  margin: 0 0 20px 0; 
+  color: #0f172a;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.card p { 
+  color: #64748b; 
+  line-height: 1.6; 
+  margin-bottom: 25px;
+  flex-grow: 1;
+}
+
+.card button {
+  background: #1677ff;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  min-width: 180px;
+}
+
+/* --- DETAIL PAGE (SOLUSI GAMBAR ZOOM) --- */
+.detail {
+  max-width: 900px;
+  margin: 40px auto;
+  background: white;
+  border-radius: 30px;
+  overflow: hidden;
+  border: 2px solid #e2e8f0;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.1);
+}
+
+.detail-img {
+  width: 100%;
+  height: 500px;
+  object-fit: contain; /* Gambar utuh, tidak di-zoom/potong */
+  background-color: #f1f5f9;
+  display: block;
+}
+
+.detail-info { padding: 40px; }
